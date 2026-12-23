@@ -6,7 +6,8 @@
   "scripts": {
     "web:copy": "node scripts/copy-web.mjs",
     "cap:sync": "node scripts/copy-web.mjs && cap sync",
-    "android:debug": "node scripts/copy-web.mjs && cap sync android && cd android && ./gradlew assembleDebug"
+    "android:debug": "node scripts/copy-web.mjs && cap sync android && cd android && ./gradlew assembleDebug",
+    "android:release": "node scripts/copy-web.mjs && cap sync android && cd android && ./gradlew bundleRelease assembleRelease"
   },
   "dependencies": {
     "@capacitor/android": "^8.6.0",

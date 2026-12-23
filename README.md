@@ -126,7 +126,7 @@ npm run cap:sync
 cd android && ./gradlew assembleDebug
 ```
 
-Die Debug-APK liegt danach unter `android/app/build/outputs/apk/debug/`. iOS braucht einen Mac mit Xcode: `npm run cap:sync`, dann `ios/App/App.xcodeproj` öffnen und im Simulator starten. Ohne Mac ist das iOS-Projekt vorbereitet, aber nicht gebaut und nicht im Simulator geprüft.
+Die Debug-APK liegt danach unter `android/app/build/outputs/apk/debug/`. Für Google Play: `npm run android:release`. Das Release-AAB und die Release-APK werden mit dem Upload-Schlüssel signiert, sobald `OJ_UPLOAD_KEYSTORE_PROPERTIES` auf eine lokale `keystore.properties` außerhalb des Repos zeigt. Schlüssel und Passwörter gehören nicht ins Repository. App-ID bleibt `de.ojgutachter.gebrauchtwagencheck`. minSdk 24, targetSdk 36. iOS braucht einen Mac mit Xcode: `npm run cap:sync`, dann `ios/App/App.xcodeproj` öffnen und im Simulator starten. Ohne Mac ist das iOS-Projekt vorbereitet, aber nicht gebaut und nicht im Simulator geprüft.
 
 Im nativen Kalender schreibt „In Kalender eintragen“ den Termin einschließlich der bisherigen Erinnerungen direkt in den Gerätekalender. Die Systemabfrage erscheint erst beim ersten Tippen auf einen solchen Knopf. Bei Ablehnung oder Sperre gibt es einen Hinweis in der aktuellen Sprache, einen Weg in die Einstellungen und die Kalenderdatei zum Teilen oder Speichern.
 
